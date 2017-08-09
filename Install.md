@@ -35,4 +35,23 @@ _Install with Debian Jessie, python 2.7 and Postgres 9.4_
 xzcat /tmp/<my_dump>.sql.xz | pg_restore -d <DATABASE>
 
 ### Run server 
-./manage.py runserver 0.0.0.0:8000
+* source ./phenology-backend/bin/activate
+* cd phenology
+* ./manage.py runserver 0.0.0.0:8000
+Run with nohup
+* nohup ./manage.py runserver 0.0.0.0:8000 &
+_cmd ‘fg’ to get it back_
+
+### Urls
+1. ^admin/
+2. ^api/
+3. ^api-auth/
+4. ^user_settings [name='user_settings']
+5. ^user_surveys/(?P<pk>\d+) [name='survey-detail']
+6. ^user_surveys [name='user_surveys']
+7. ^user_snowcover/(?P<pk>\d+) [name='snowcover-detail']
+8. ^user_snowcover [name='user_snowcover']
+9. ^portail/
+10. ^select2/
+11. ^static\/(?P<path>.*)$
+12. ^media\/(?P<path>.*)$
