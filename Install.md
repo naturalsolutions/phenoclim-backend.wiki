@@ -15,14 +15,14 @@ _Install with Debian Jessie, python 2.7 and Postgres 9.4_
 * sudo apt-get install postgis 
 
 ### Create db postgres
-* USER = <USER>
-* PASSWORD = <PASSWORD>
+* USER = _MYUSER_
+* PASSWORD = _MYPASSWORD_
 * sudo -u postgres psql
-* postgres=# CREATE USER <USER>;
-* postgres=# ALTER ROLE <USER> with CREATEDB;
-* postgres=# ALTER USER <USER> WITH ENCRYPTED PASSWORD '<PASSWORD>';
-* postgres=# CREATE DATABASE "<DATABASE>" WITH OWNER "<USER>" ENCODING 'UTF8' LC_COLLATE = 'fr_FR.UTF-8' LC_CTYPE= 'fr_FR.UTF-8' TEMPLATE= "template0";
-* postgres-# \c <DATABASE>;
+* postgres=# CREATE USER _MYUSER_;
+* postgres=# ALTER ROLE _MYUSER_ with CREATEDB;
+* postgres=# ALTER USER _MYUSER_ WITH ENCRYPTED PASSWORD _MYPASSWORD_;
+* postgres=# CREATE DATABASE _MYDATABASE_ WITH OWNER MYUSER ENCODING 'UTF8' LC_COLLATE = 'fr_FR.UTF-8' LC_CTYPE= 'fr_FR.UTF-8' TEMPLATE= "template0";
+* postgres-# \c 'DATABASE';
 * phenology=# CREATE EXTENSION postgis;
 * phenology=# CREATE EXTENSION postgis_topology;
 * phenology=# CREATE EXTENSION fuzzystrmatch;
