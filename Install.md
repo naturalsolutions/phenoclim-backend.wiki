@@ -17,7 +17,8 @@ _Install with Debian Jessie, python 2.7 and Postgres 9.4_
 ### Create db postgres
 * USER = _MYUSER_
 * PASSWORD = _MYPASSWORD_
-* sudo -u postgres psql
+* sudo -u postgres 
+* psql
 * postgres=# CREATE USER _MYUSER_;
 * postgres=# ALTER ROLE _MYUSER_ with CREATEDB;
 * postgres=# ALTER USER _MYUSER_ WITH ENCRYPTED PASSWORD _MYPASSWORD_;
