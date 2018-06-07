@@ -15,8 +15,8 @@ _Install with Debian Jessie, python 2.7 and Postgres 9.4_
 * sudo apt-get install postgis 
 
 ### Create db postgres
-* USER = _MYUSER_
-* PASSWORD = _MYPASSWORD_
+ USER = _MYUSER_
+ PASSWORD = _MYPASSWORD_
 * sudo -u postgres 
 * psql
 * postgres=# CREATE USER _MYUSER_;
